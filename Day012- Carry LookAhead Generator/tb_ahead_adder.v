@@ -11,35 +11,20 @@ reg clk;
 initial begin
     $dumpfile("ahead_adder_wave.vcd");
     $dumpvars(0,tb_ahead_adder);
+    #10;
 
     clk=0;
-    a=0000;b=0000;cin=0;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
-    a=0000;b=0000;cin=1;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
+    a=0000;b=0000;cin=0;#10;
+    a=0000;b=0000;cin=1;#10;
 
-    a=1100;b=0011;cin=0;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
-    a=1100;b=0011;cin=1;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
+    a=1100;b=0011;cin=0;#10;
+    a=1100;b=0011;cin=1;#10;
 
-    a=1010;b=0101;cin=0;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
-    a=1010;b=0101;cin=1;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
+    a=1010;b=0101;cin=0;#10;
+    a=1010;b=0101;cin=1;#10;
 
-    a=1001;b=0110;cin=0;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
-    a=1001;b=0110;cin=1;
-    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
-             $time,a,b,cin,sum,cout);#10;
+    a=1001;b=0110;cin=0;#10;
+    a=1001;b=0110;cin=1;#10;
             
     $finish;
 
@@ -48,6 +33,15 @@ end
 
 always begin
     #5 clk=~clk;
+end
+
+initial begin
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+             $time,a,b,cin,sum,cout);
+
+    #80;
+    $finish;
+     
 end
 
 
