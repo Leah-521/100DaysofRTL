@@ -9,7 +9,7 @@ wire cout;
 reg clk;
 
 initial begin
-    $dumpfile("tb_ahead_adder_wave.vcd");
+    $dumpfile("ahead_adder_wave.vcd");
     $dumpvars(0,tb_ahead_adder);
 
     clk=0;
