@@ -14,31 +14,31 @@ initial begin
 
     clk=0;
     a=0000;b=0000;cin=0;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
     a=0000;b=0000;cin=1;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
 
     a=1100;b=0011;cin=0;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
     a=1100;b=0011;cin=1;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
 
     a=1010;b=0101;cin=0;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
     a=1010;b=0101;cin=1;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
 
     a=1001;b=0110;cin=0;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
     a=1001;b=0110;cin=1;
-    $display("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
+    $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);#10;
             
     $finish;
