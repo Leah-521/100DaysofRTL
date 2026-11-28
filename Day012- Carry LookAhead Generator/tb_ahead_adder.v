@@ -39,7 +39,7 @@ initial begin
     $monitor("time=%0d,a=%b,b=%b,cin=%b,sum=%b,cout=%b",
              $time,a,b,cin,sum,cout);
 
-    #80;
+    #90;
     $finish;
      
 end
