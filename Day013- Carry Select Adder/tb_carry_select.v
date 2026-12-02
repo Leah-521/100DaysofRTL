@@ -1,0 +1,52 @@
+module tb_carry_select();
+
+reg [3:0] A;
+reg [3:0] B;
+reg Carry;
+wire [3:0] Sum;
+wire Cout;
+
+reg clk;
+
+initial begin
+    clk=0;
+    A=4'b0000;B=4'b1111;Carry=1'b0;#10
+    A=4'b0000;B=4'b1111;Carry=1'b1;#10
+
+    A=4'b1100;B=4'b0011;Carry=1'b0;#10
+    A=4'b1100;B=4'b0011;Carry=1'b1;#10
+
+    A=4'b1001;B=4'b0110;Carry=1'b0;#10
+    A=4'b1001;B=4'b0110;Carry=1'b1;#10
+
+    A=4'b1010;B=4'b0101;Carry=1'b0;#10
+    A=4'b1010;B=4'b0101;Carry=1'b1;#10
+end
+
+always begin
+    #5 clk=~clk;
+end
+
+initial begin
+    $dumpfile("carry_select.vcd");
+    $dumpvars(0,tb_carry_select);
+
+
+    $monitor("time=%0d,A=%0b,B=%0b,Carry=%0b,Sum=%0b,Cout=%0b"
+              time,A,B,Carry,Sum,Cout);
+
+    #90
+    $finish
+end
+
+
+carry_select u_carry_select(
+    .A(A),
+    .B(B),
+    .Cin(Cin),
+    .Sum(Sum),
+    .Cout(Cout)
+);
+
+
+endmoudle
