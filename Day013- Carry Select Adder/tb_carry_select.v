@@ -34,7 +34,7 @@ initial begin
     $dumpvars(0,tb_carry_select);
 
 
-    $monitor("time = %0d,A = %0b,B = %0b,Carry = %0b,Sum = %0b,Cout = %0b",
+    $monitor("time=%-4d | A=%04b | B=%04b | Carry=%1b | Sum = %04b | Cout=%1b",
               $time,A,B,Carry,Sum,Cout);
 
     #90
