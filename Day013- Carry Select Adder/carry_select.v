@@ -113,7 +113,7 @@ mux m4(
 mux m5(
       .a(w[8]),
       .b(w[16]),
-      .sel(carry),
+      .sel(Carry),
       .y(Cout));
 
 
