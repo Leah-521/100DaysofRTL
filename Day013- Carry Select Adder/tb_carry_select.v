@@ -21,6 +21,8 @@ initial begin
 
     A=4'b1010;B=4'b0101;Carry=1'b0;#10
     A=4'b1010;B=4'b0101;Carry=1'b1;#10
+    $finish
+    
 end
 
 always begin
